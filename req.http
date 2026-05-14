@@ -1,0 +1,47 @@
+### USER REQUEST
+
+###read all users
+GET http://localhost:3000/user-api/user
+
+###read user by name
+GET http://localhost:3000/user-api/users?name=New
+
+###dlete user by id
+DELETE http://localhost:3000/user-api/user?name=New
+
+###post user
+POST http://localhost:3000/user-api/users
+Content-Type: application/json
+
+{
+    
+    "name": "New",
+    "age": 30
+}
+
+###update user by name
+PUT http://localhost:3000/user-api/u-user?name=New    
+Content-Type: application/json
+
+{
+    "name":"simpi",
+    "age": 33
+}
+
+###read all products
+GET http://localhost:3000/product-api/products
+
+###read product by id
+GET http://localhost:3000/product-api/products/1
+
+###post product
+POST http://localhost:3000/product-api/product
+Content-Type: application/json
+
+{
+    "name": "eye liner",
+    "price": 99.99
+}
+
+###delete product by id
+DELETE http://localhost:3000/product-api/products/3
